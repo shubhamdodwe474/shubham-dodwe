@@ -44,3 +44,24 @@ B.Tech CSE Student | Aspiring Software Developer
 ---
 
 <h3 align="center">Learning Today, Building Tomorrow 🚀</h3>
+## 💻 Tech Stack & Tools
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=c,cpp,git,github,vscode,html,css" />
+</p>
+## 📊 GitHub Statistics
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=Shubhamdodwe474&show_icons=true&theme=tokyonight" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shubhamdodwe474&layout=compact&theme=tokyonight" height="170"/>
+</p>
+## 🔥 Contribution Streak
+
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=Shubhamdodwe474&theme=tokyonight"/>
+</p>
+## 👀 Profile Visitors
+
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=Shubhamdodwe474&label=Profile%20Views&color=blue&style=flat"/>
+</p>
